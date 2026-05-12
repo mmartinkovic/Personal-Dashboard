@@ -50,6 +50,11 @@ function getGreeting() {
     greetingMsg + ", " + "Matej!";
 }
 
+function saveFocus() {
+  const data = document.getElementById("focus-textarea").value;
+  localStorage.setItem("mainFocus", data);
+}
+
 refreshDate();
 getTimeClock();
 getDateClock();

@@ -37,7 +37,15 @@
         <div class="clock-time" id="clock-time"></div>
         <div id="clock-date"></div>
       </div>
-      <div class="focus">FOCUS OF THE DAY</div>
+      <div class="focus">
+        <h2>What is your main focus today?</h2>
+        <textarea
+          name="focus-textarea"
+          id="focus-textarea"
+          placeholder="Conquer the world, ..."
+        ></textarea>
+        <button onclick="saveFocus()">Submit</button>
+      </div>
     </main>
     <footer>
       <div class="to-do-list">TO-DO LIST</div>
